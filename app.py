@@ -4,3 +4,5 @@ daily_savings = input("How much money have you saved today?")
 
 daily_savings = float(daily_savings)
 weekly_savings = daily_savings * 7 
+
+print(f"You are on track to save ${weekly_savings:.2f} this week!") 
